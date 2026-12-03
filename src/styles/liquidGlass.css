@@ -1,0 +1,232 @@
+/* ==========================================================================
+   Premium Apple-Style Liquid Glass Design System
+   Royal Blue (#2563EB) + Deep Blue (#0B1F4D) + Crisp White (#FFFFFF)
+   ========================================================================== */
+
+:root {
+  --color-royal: #2563eb;
+  --color-royal-dark: #1d4ed8;
+  --color-navy: #0b1f4d;
+  --color-ink: #0f172a;
+  --color-muted: #475569;
+  --color-bg: #ffffff;
+  --color-ice: #eff6ff;
+  --glass-bg: rgba(255, 255, 255, 0.72);
+  --glass-bg-strong: rgba(255, 255, 255, 0.86);
+  --glass-border: rgba(255, 255, 255, 0.9);
+  --glass-blue-border: rgba(37, 99, 235, 0.16);
+  --glass-shadow:
+    0 20px 48px -18px rgba(11, 31, 77, 0.12),
+    0 6px 18px -6px rgba(37, 99, 235, 0.08);
+  --glass-shadow-hover:
+    0 28px 60px -16px rgba(37, 99, 235, 0.2),
+    0 10px 24px -8px rgba(11, 31, 77, 0.12);
+}
+
+/* Liquid Glass Card Surface */
+.liquid-glass {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.85) 0%,
+    rgba(239, 246, 255, 0.68) 100%
+  );
+  backdrop-filter: blur(22px) saturate(185%);
+  -webkit-backdrop-filter: blur(22px) saturate(185%);
+  border: 1px solid var(--glass-blue-border);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.95),
+    inset 0 -1px 1px rgba(37, 99, 235, 0.06),
+    var(--glass-shadow);
+  transition:
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease;
+}
+
+.liquid-glass-interactive:hover {
+  transform: translateY(-4px);
+  border-color: rgba(37, 99, 235, 0.34);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 1),
+    inset 0 -1px 2px rgba(37, 99, 235, 0.12),
+    var(--glass-shadow-hover);
+}
+
+/* Deep Royal Blue Liquid Glass Card */
+.liquid-glass-royal {
+  background: linear-gradient(
+    135deg,
+    rgba(11, 31, 77, 0.95) 0%,
+    rgba(23, 58, 138, 0.92) 55%,
+    rgba(37, 99, 235, 0.9) 100%
+  );
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.32),
+    0 28px 64px -18px rgba(11, 31, 77, 0.45),
+    0 10px 28px -10px rgba(37, 99, 235, 0.35);
+}
+
+/* Pill / Chip Liquid Glass */
+.liquid-pill {
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(14px) saturate(170%);
+  -webkit-backdrop-filter: blur(14px) saturate(170%);
+  border: 1px solid rgba(37, 99, 235, 0.16);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    0 6px 18px -6px rgba(11, 31, 77, 0.1);
+}
+
+/* Primary Royal Blue Glass Button */
+.btn-royal-glass {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 60%, #1e40af 100%);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.42),
+    0 12px 28px -8px rgba(37, 99, 235, 0.5);
+  transition:
+    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.25s ease;
+}
+
+.btn-royal-glass:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.55),
+    0 18px 34px -8px rgba(37, 99, 235, 0.62);
+}
+
+.btn-royal-glass:active {
+  transform: translateY(0);
+}
+
+/* Secondary Frosted Liquid Glass Button */
+.btn-frosted-glass {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.9) 0%,
+    rgba(239, 246, 255, 0.78) 100%
+  );
+  color: var(--color-navy);
+  backdrop-filter: blur(18px) saturate(180%);
+  -webkit-backdrop-filter: blur(18px) saturate(180%);
+  border: 1px solid rgba(37, 99, 235, 0.22);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.96),
+    0 10px 24px -10px rgba(11, 31, 77, 0.14);
+  transition:
+    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.25s ease,
+    box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.25s ease;
+}
+
+.btn-frosted-glass:hover {
+  transform: translateY(-2px);
+  border-color: rgba(37, 99, 235, 0.45);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 1),
+    0 16px 32px -10px rgba(37, 99, 235, 0.22);
+}
+
+/* Subtle Specular Shimmer on Featured Elements */
+.glass-specular-ring {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.92),
+    rgba(191, 219, 254, 0.55),
+    rgba(37, 99, 235, 0.35),
+    rgba(255, 255, 255, 0.88)
+  );
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow:
+    0 24px 64px -14px rgba(37, 99, 235, 0.32),
+    inset 0 2px 3px rgba(255, 255, 255, 0.9);
+}
+
+/* Ambient Floating Orbs (Compositor-Friendly & Motion-Safe) */
+@keyframes floatOrb {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(18px, -22px, 0) scale(1.04);
+  }
+}
+
+@keyframes floatIcon {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+.ambient-orb {
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .ambient-orb-slow {
+    animation: floatOrb 14s ease-in-out infinite;
+  }
+  .ambient-orb-slower {
+    animation: floatOrb 18s ease-in-out infinite reverse;
+  }
+  .float-badge-1 {
+    animation: floatIcon 5.2s ease-in-out infinite;
+  }
+  .float-badge-2 {
+    animation: floatIcon 6.4s ease-in-out 0.8s infinite;
+  }
+  .float-badge-3 {
+    animation: floatIcon 5.8s ease-in-out 1.4s infinite;
+  }
+  .float-badge-4 {
+    animation: floatIcon 6.8s ease-in-out 0.4s infinite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .liquid-glass,
+  .btn-royal-glass,
+  .btn-frosted-glass {
+    transition:
+      border-color 0.2s ease,
+      background-color 0.2s ease,
+      box-shadow 0.2s ease;
+  }
+  .liquid-glass-interactive:hover,
+  .btn-royal-glass:hover,
+  .btn-frosted-glass:hover {
+    transform: none;
+  }
+}
+
+/* Responsive Section Typography */
+.section-heading {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  font-size: clamp(1.85rem, 1.35rem + 2vw, 2.85rem);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  color: var(--color-navy);
+}
+
+.hero-heading {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  font-size: clamp(2.25rem, 1.5rem + 3.1vw, 4rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  color: var(--color-navy);
+}
